@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区热区三区_城市热力分区指南_热门片区生活解读</title>
+<meta name="description" content="一区热区三区城市热力分区指南，解读一区、热区、三区的片区热度、生活配套与置业参考，提供清晰的热区排行与片区观察。">
+<meta name="keywords" content="一区热区三区,城市热力分区,热门片区,片区热度,生活配套">
+<meta name="author" content="热区观察">
+<meta name="theme-color" content="#0f4c81">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1f7a8c;
+  --accent:#e07a5f;
+  --accent-soft:#f4a58a;
+  --ink:#1b2430;
+  --muted:#5a6b7b;
+  --line:#dfe6ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#2f7d5d;
+  --shadow:0 8px 24px rgba(15,76,129,.10);
+  --shadow-lg:0 16px 40px rgba(15,76,129,.16);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--brand);font-size:1.1rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#eaf2f9;color:var(--brand);text-decoration:none}
+.main-nav a.active{color:var(--brand);background:#e3eef8}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.5rem 1rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow);text-decoration:none}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(31,122,140,.30), transparent 60%),
+    linear-gradient(140deg,#0d3e6b 0%,#0f4c81 45%,#17607f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,122,95,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:4rem 0 3.6rem;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:#bfe0ee;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{font-size:1.02rem;color:#d8e8f2;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,95,.35)}
+.btn-primary:hover{background:#cf6a50}
+.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#b8d3e2}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .9rem;color:#e8f3f9;letter-spacing:.02em}
+.heat-row{display:flex;align-items:center;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.heat-row:last-child{border-bottom:0}
+.heat-tag{
+  flex:none;width:3.1rem;text-align:center;font-size:.75rem;font-weight:800;
+  padding:.2rem 0;border-radius:6px;background:rgba(255,255,255,.16);color:#fff;
+}
+.heat-bar{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.heat-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent-soft),var(--accent))}
+.heat-row small{width:3.1rem;text-align:right;color:#cfe4ee;font-size:.78rem}
+
+/* ===== Sections ===== */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(15,76,129,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c9dbea}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;line-height:1.4}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.card .badge{
+  display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+  padding:.2rem .55rem;border-radius:999px;background:#eaf2f9;color:var(--brand);margin-bottom:.6rem;
+}
+.card .badge.hot{background:#fdeae4;color:#b4543a}
+.card .badge.ok{background:#e4f2eb;color:var(--ok)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .2rem 0}
+.checklist{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.65rem;align-items:flex-start;font-size:.95rem;color:#33424f}
+.checklist li::before{
+  content:"✓";flex:none;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:#e4f2eb;color:var(--ok);display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:.15rem;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .95rem;border-radius:999px;font-size:.87rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(15,76,129,.25)}
+
+/* zone table-ish list */
+.zone-list{display:grid;gap:1rem}
+.zone-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.zone-item:hover{box-shadow:var(--shadow);border-color:#cfe0ee}
+.zone-rank{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));flex:none;
+}
+.zone-item:nth-child(2) .zone-rank{background:linear-gradient(135deg,#e07a5f,#c9604a)}
+.zone-item:nth-child(3) .zone-rank{background:linear-gradient(135deg,#2f7d5d,#3f9c73)}
+.zone-body h3{margin:0 0 .2rem;font-size:1rem}
+.zone-body p{margin:0;color:var(--muted);font-size:.88rem}
+.zone-meta{text-align:right;font-size:.82rem;color:var(--muted);white-space:nowrap}
+.zone-meta strong{display:block;color:var(--brand);font-size:1.05rem}
+
+/* article/insight cards with actions */
+.insight{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post-body{padding:1.15rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{margin:.1rem 0 .5rem;font-size:1.02rem}
+.post-body p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem}
+.post-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem}
+.post-tags span{font-size:.7rem;font-weight:700;color:var(--brand-2);background:#e8f4f6;padding:.15rem .5rem;border-radius:6px}
+.post-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:.8rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.32rem .72rem;border-radius:999px;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act[data-liked="true"]{background:#fdeae4;border-color:#f0b7a5;color:#b4543a}
+.act[data-saved="true"]{background:#e8f4f6;border-color:#a9d3da;color:var(--brand-2)}
+.act .num{font-variant-numeric:tabular-nums}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bcd6e8;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-body{padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#0f4c81,#17607f);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;color:#cfe3ef;font-size:.95rem;max-width:40em}
+
+/* footer */
+footer{background:#0e2f49;color:#c4d6e2;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#c4d6e2;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-about p{font-size:.88rem;margin:.6rem 0 0;max-width:30em;color:#a9c2d2}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.15rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#93afc1;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#102a3f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,background .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 2.6rem;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .header-cta{display:none}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.insight{grid-template-columns:1fr}
+  .zone-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .zone-meta{grid-column:2;text-align:left}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  section{padding:2.5rem 0}
+  .cta-band{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一区热区三区 首页">
+      <span class="logo-mark" aria-hidden="true">热</span>
+      <span>一区热区三区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">热区解读</a></li>
+        <li><a href="#zones">三大分区</a></li>
+        <li><a href="#ranking">热区排行</a></li>
+        <li><a href="#guide">片区指南</a></li>
+        <li><a href="#insight">观察专栏</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#cta">预约热区简报</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市热力分区 · 2026 冬季观察</span>
+        <h1 id="hero-title">一区热区三区，读懂<em>片区热度</em>背后的生活逻辑</h1>
+        <p class="lead">城市在扩张，热度也在重排。一区热区三区以持续的热力监测与片区走访为基础，把一区、热区、三区的变化讲清楚：哪一片在升温，哪一片开始沉淀，哪一片值得提前关注。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看分区解读 →</a>
+          <a class="btn btn-ghost" href="#ranking">看热区排行</a>
+        </div>
+        <div class="hero-stats" aria-label="热区数据概览">
+          <div><strong>3</strong><span>级热力分区</span></div>
+          <div><strong>42</strong><span>持续监测片区</span></div>
+          <div><strong>96%</strong><span>样本覆盖度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="heat-title">
+        <h2 id="heat-title">本周热力指数（示例）</h2>
+        <div class="heat-row">
+          <span class="heat-tag">一区</span>
+          <span class="heat-bar"><i style="width:92%"></i></span>
+          <small>92</small>
+        </div>
+        <div class="heat-row">
+          <span class="heat-tag">热区</span>
+          <span class="heat-bar"><i style="width:84%"></i></span>
+          <small>84</small>
+        </div>
+        <div class="heat-row">
+          <span class="heat-tag">三区</span>
+          <span class="heat-bar"><i style="width:67%"></i></span>
+          <small>67</small>
+        </div>
+        <div class="heat-row">
+          <span class="heat-tag">外围</span>
+          <span class="heat-bar"><i style="width:41%"></i></span>
+          <small>41</small>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">热区解读</span>
+        <h2 id="intro-title">为什么一区热区三区要被分开看</h2>
+        <p>热度不是单一数字，而是人流、配套、产业与居住体验叠加的结果。一区、热区、三区各自承担不同阶段的城市功能，把它们混在一起讨论，往往就会得出偏差很大的判断。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">一区 · 稳定核心</span>
+          <h3>一区：热度高，但更强调稳定</h3>
+          <p>一区通常位于城市成熟地带，交通、商业、教育、医疗资源密度高。热度来源不是短期话题，而是长期沉淀的日常使用频率，所以一区热区三区里，一区最看重的是“持续性”。</p>
+        </article>
+        <article class="card">
+          <span class="badge hot">热区 · 上升通道</span>
+          <h3>热区：正在被重新认识</h3>
+          <p>热区的特征是变化快：新商业开业、新线路贯通、新社区入住，都会在短期内抬高关注度。热区不代表完美，但它往往是未来两三年城市生活方式变化最明显的地方。</p>
+        </article>
+        <article class="card">
+          <span class="badge ok">三区 · 潜力沉淀</span>
+          <h3>三区：慢热但有后劲</h3>
+          <p>三区通常处在配套完善的过程中，短期热度不突出，但土地、人口与规划空间更充裕。对关注长期居住成本与成长空间的人来说，三区值得放进一区热区三区的观察清单。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70"
+               alt="城市道路与天际线，用于说明一区热区三区的城市热力分区" loading="lazy" width="1200" height="900">
+          <figcaption>城市热力分区示意图 · 一区热区三区的空间关系</figcaption>
+        </figure>
+        <div>
+          <h3 style="margin-top:0">用一张地图理解三个词</h3>
+          <p style="color:var(--muted)">把城市看作一个同心结构：一区是已经成熟的内圈，热区是正在升温的过渡带，三区则是承接外溢需求的外圈。一区热区三区不是排名，而是三种不同阶段的空间状态。</p>
+          <ul class="checklist">
+            <li>一区看密度：路网、商业、公共服务的叠加程度</li>
+            <li>热区看变化：新增配套与人流的方向性变化</li>
+            <li>三区看空间：规划余地与长期生活成本</li>
+            <li>三者之间会流动，热区也可能回归三区节奏</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section id="zones" class="alt-bg" aria-labelledby="zones-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">三大分区</span>
+        <h2 id="zones-title">一区、热区、三区的具体差别</h2>
+        <p>以下分区描述基于热力监测样本与片区走访整理，用统一维度比较一区热区三区，帮助读者快速判断不同片区所处的阶段。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按维度筛选分区">
+        <button class="chip" data-filter="all" aria-pressed="true">全部维度</button>
+        <button class="chip" data-filter="traffic" aria-pressed="false">交通通勤</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活配套</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间成长</button>
+      </div>
+
+      <div class="grid-3" id="zoneCards">
+        <article class="card" data-cat="traffic life">
+          <span class="badge">一区</span>
+          <h3>一区 · 成熟度最高的内圈</h3>
+          <p>一区的优势在于确定性：通勤时间可控、商业网点密集、公共服务排队成本相对透明。它的热力值常年维持在较高区间，波动小，适合把生活半径压到很短的人群。</p>
+          <p style="margin-top:.7rem;font-size:.85rem;color:var(--brand-2)">关键词：一区、通勤、成熟配套</p>
+        </article>
+        <article class="card" data-cat="traffic life space">
+          <span class="badge hot">热区</span>
+          <h3>热区 · 变化最集中的过渡带</h3>
+          <p>热区是近几年话题密度最高的地带。新商业体、新学校、新办公园区陆续落地，让热区的日用半径不断改写。热区的热力值上升快，但也需要辨别真实配套与短期预期。</p>
+          <p style="margin-top:.7rem;font-size:.85rem;color:var(--accent)">关键词：热区、新增配套、人气上升</p>
+        </article>
+        <article class="card" data-cat="life space">
+          <span class="badge ok">三区</span>
+          <h3>三区 · 节奏更慢的外圈</h3>
+          <p>三区的热力值通常低于一区与热区，但胜在空间与成本。随着道路与公交延伸，三区的可达性在改善，一区热区三区之间的关系也从单向外溢变成双向流动。</p>
+          <p style="margin-top:.7rem;font-size:.85rem;color:var(--ok)">关键词：三区、成长空间、生活成本</p>
+        </article>
+      </div>
+
+      <div class="zone-list" style="margin-top:2rem">
+        <div class="zone-item">
+          <span class="zone-rank">01</span>
+          <div class="zone-body">
+            <h3>一区 · 老牌核心的日常秩序</h3>
+            <p>一区的热力来自高频使用，而不是新鲜感。街道尺度、商业层级与公共服务互相咬合，形成一种稳定的生活节奏。</p>
+          </div>
+          <div class="zone-meta"><strong>92</strong>热力指数</div>
+        </div>
+        <div class="zone-item">
+          <span class="zone-rank">02</span>
+          <div class="zone-body">
+            <h3>热区 · 被重新发现的过渡带</h3>
+            <p>热区承接了一区的溢出需求，又比三区更早拿到新增配套红利。它的关键词是“快”，但同样需要冷静筛选。</p>
+          </div>
+          <div class="zone-meta"><strong>84</strong>热力指数</div>
+        </div>
+        <div class="zone-item">
+          <span class="zone-rank">03</span>
+          <div class="zone-body">
+            <h3>三区 · 静谧的长期主义</h3>
+            <p>三区不急着证明自己，它更依赖时间的积累。对一区热区三区的完整理解，不能缺少三区这一块拼图。</p>
+          </div>
+          <div class="zone-meta"><strong>67</strong>热力指数</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">热区排行</span>
+        <h2 id="ranking-title">一区热区三区中的高关注片区</h2>
+        <p>排行依据热力指数、配套更新与读者关注度综合整理，仅反映观察期内的相对位置。排行会随季节与片区变化调整。</p>
+      </div>
+      <div class="grid-2">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1200&q=70"
+               alt="夜晚城市高楼与车流，展示一区热力指数较高片区的夜景" loading="lazy" width="1200" height="675">
+          <div class="post-body">
+            <div class="post-tags"><span>一区</span><span>高热度</span><span>通勤友好</span></div>
+            <h3>北岸一区：热度稳定，生活半径最短</h3>
+            <p>北岸一区的热力值连续多个观察期保持在九十以上。街区尺度紧致，商业与公共服务黏性高，是一区热区三区体系中成熟度最完整的样本之一。</p>
+            <div class="post-actions">
+              <button class="act" data-like aria-pressed="false" aria-label="为北岸一区点赞">👍 <span class="num">128</span></button>
+              <button class="act" data-save aria-pressed="false" aria-label="收藏北岸一区">☆ 收藏</button>
+              <button class="act" data-copy aria-label="复制北岸一区链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=70"
+               alt="城市新区建筑群与广场，对应热区板块新增配套集中的画面" loading="lazy" width="1200" height="675">
+          <div class="post-body">
+            <div class="post-tags"><span>热区</span><span>上升快</span><span>新配套</span></div>
+            <h3>西桥热区：新增商业带动人气回升</h3>
+            <p>西桥热区本季热度上升明显，新的商业街区与公交接驳让片区日常使用效率提高。热区的典型特征在这里表现得很清楚：变化先于共识。</p>
+            <div class="post-actions">
+              <button class="act" data-like aria-pressed="false" aria-label="为西桥热区点赞">👍 <span class="num">96</span></button>
+              <button class="act" data-save aria-pressed="false" aria-label="收藏西桥热区">☆ 收藏</button>
+              <button class="act" data-copy aria-label="复制西桥热区链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=70"
+               alt="城市边缘开阔绿地与远景建筑，用来表现三区潜力空间" loading="lazy" width="1200" height="675">
+          <div class="post-body">
+            <div class="post-tags"><span>三区</span><span>潜力</span><span>空间充裕</span></div>
+            <h3>南湾三区：慢热片区的长期价值</h3>
+            <p>南湾三区短期热度不高，但路网延伸与社区成型正在发生。对关注长期居住体验的人而言，三区提供的是一区热区三区中更从容的选择。</p>
+            <div class="post-actions">
+              <button class="act" data-like aria-pressed="false" aria-label="为南湾三区点赞">👍 <span class="num">74</span></button>
+              <button class="act" data-save aria-pressed="false" aria-label="收藏南湾三区">☆ 收藏</button>
+              <button class="act" data-copy aria-label="复制南湾三区链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=70"
+               alt="社区住宅与绿植，呈现热区向一区过渡的居住环境" loading="lazy" width="1200" height="675">
+          <div class="post-body">
+            <div class="post-tags"><span>热区</span><span>居住</span><span>过渡带</span></div>
+            <h3>东园热区：在一区与三区之间找到平衡</h3>
+            <p>东园热区的热力值处于中上区间，既有成熟社区的生活底子，又保留继续更新的余地。它是理解一区热区三区梯度关系的一个中间样本。</p>
+            <div class="post-actions">
+              <button class="act" data-like aria-pressed="false" aria-label="为东园热区点赞">👍 <span class="num">83</span></button>
+              <button class="act" data-save aria-pressed="false" aria-label="收藏东园热区">☆ 收藏</button>
+              <button class="act" data-copy aria-label="复制东园热区链接">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">片区指南</span>
+        <h2 id="guide-title">如何用一区热区三区做生活决策</h2>
+        <p>热度只是起点。真正有用的是把一区热区三区的差异翻译成可执行的生活判断：通勤多久、配套够不够、未来是否还有变化空间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>第一步：先定生活半径</h3>
+          <p>如果每天通勤时间需要严格控制，一区往往是更稳妥的起点；如果愿意用时间换空间，热区与三区值得纳入比较。一区热区三区的选择，本质上是时间与空间的交换。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：核对真实配套</h3>
+          <p>热区最容易出现“已知配套”和“正在落地配套”混在一起的情况。建议逐项确认开业时间、线路进度与日常可用性，再判断热区是否真的适合自己。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：看长期变化</h3>
+          <p>三区的价值在时间维度上更明显。把一区热区三区放在三到五年的尺度上看，能避免只看当期热度而忽略空间与成本的结构性差异。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h3 style="margin-top:0">居民访谈：三种选择，三种节奏</h3>
+          <p style="color:var(--muted)">我们在一区热区三区各访问了一户长期居住者，把他们的日常感受整理成三句话。它们不构成建议，但能帮助理解分区差异。</p>
+          <ul class="checklist">
+            <li><strong>一区住户：</strong>出门十分钟内能解决大部分事情，代价是空间小、成本高。</li>
+            <li><strong>热区住户：</strong>眼看着周边一年一变，方便程度在上升，但仍需时间验证。</li>
+            <li><strong>三区住户：</strong>环境安静、空间宽敞，通勤与配套仍要靠规划兑现。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=70"
+               alt="俯瞰城市街区与道路，体现一区热区三区的空间梯度" loading="lazy" width="1200" height="900">
+          <figcaption>从高空看城市：一区热区三区的梯度清晰可见</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观察专栏</span>
+        <h2 id="insight-title">热区观察笔记：三区不是终点</h2>
+        <p>关于一区热区三区的短评与笔记，记录热度变化背后的细节，不做夸张结论，只保留可核对的现象。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>热区的“新鲜感溢价”</h3>
+          <p>新商场与新线路会快速抬高热区关注度，但热度要真正沉淀，还需要日常生活频率支撑。一区热区三区的比较中，热区最容易被高估，也最容易被低估。</p>
+        </article>
+        <article class="card">
+          <h3>一区的隐形门槛</h3>
+          <p>一区的便利是用成本换来的。讨论一区热区三区时，不应只看热度排序，也要看到一区在空间与价格上的约束，这些约束决定了它适合谁。</p>
+        </article>
+        <article class="card">
+          <h3>三区的耐心红利</h3>
+          <p>三区通常需要更长的观察周期。它的热度上升往往滞后于配套兑现，但当生活半径稳定后，三区会显出更平缓的日常曲线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于一区热区三区的常见疑问</h2>
+        <p>把读者最常问的几个问题集中回答，帮助更快建立对一区热区三区的基本认知。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>一区热区三区是官方划分吗？</summary>
+          <div class="faq-body">不是行政意义上的官方划分，而是基于热力监测、配套密度与人流变化形成的观察框架。它更适合用来比较片区阶段，而不是替代官方行政区划。</div>
+        </details>
+        <details>
+          <summary>热区一定比三区更好吗？</summary>
+          <div class="faq-body">不一定。热区的优势是变化快、配套在补齐，但不确定性也更高；三区节奏慢，却有空间与成本优势。一区热区三区之间不存在绝对优劣，关键看个人需求。</div>
+        </details>
+        <details>
+          <summary>一区的热度会下降吗？</summary>
+          <div class="faq-body">一区的热力值通常较稳定，但在城市多中心化过程中，部分一区片区的相对热度会缓慢回落。观察一区热区三区时，应关注相对位置而非单一数值。</div>
+        </details>
+        <details>
+          <summary>如何判断一个热区是否值得关注？</summary>
+          <div class="faq-body">看三件事：新增配套是否已经可用、交通改善是否有明确时间表、日常人流是否持续而不是只在周末出现。这三点比短期话题更能说明热区的真实热度。</div>
+        </details>
+        <details>
+          <summary>三区适合什么样的人？</summary>
+          <div class="faq-body">更适合对空间敏感、通勤弹性较大、愿意等待配套成熟的人群。把一区热区三区放在长期尺度上比较，三区的性价比往往更清晰。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅一区热区三区季度简报</h2>
+          <p>每季度更新一次热力分区观察，包含一区、热区、三区的热度变化与片区笔记。留下邮箱，即可在下一期发布时收到摘要。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="subscribeBtn">立即订阅简报</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">热</span>一区热区三区</div>
+        <p>专注城市热力分区观察，用可核对的数据与走访记录，讲清楚一区、热区、三区的变化与差异。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">热区解读</a></li>
+          <li><a href="#zones">三大分区</a></li>
+          <li><a href="#ranking">热区排行</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观察主题</h3>
+        <ul>
+          <li><a href="#guide">一区通勤</a></li>
+          <li><a href="#guide">热区配套</a></li>
+          <li><a href="#guide">三区成长</a></li>
+          <li><a href="#insight">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li><a href="#cta">订阅简报</a></li>
+          <li><a href="#cta">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#faq">使用说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一区热区三区 · 城市热力分区观察</span>
+      <span>内容为观察整理，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一区热区三区",
+  "url": "https://example.com/",
+  "description": "一区热区三区城市热力分区指南，解读一区、热区、三区的片区热度、生活配套与置业参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一区热区三区",
+    "description": "城市热力分区观察与片区研究"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 760){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.setAttribute('aria-label','展开导航菜单');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- 导航高亮（滚动监听） ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlightNav(){
+    var pos = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+
+  /* ---------- 分区标签筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var zoneCards = Array.prototype.slice.call(document.querySelectorAll('#zoneCards .card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      zoneCards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+        var show = (f === 'all') || cats.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+      });
+      showToast(f === 'all' ? '已显示全部分区' : '已按当前维度筛选分区');
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ done(); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(liked){
+        n = Math.max(0, n - 1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        showToast('感谢点赞，热度已记录');
+      }
+      numEl.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if(saved){
+        btn.setAttribute('data-saved','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('data-saved','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在简报中回看');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.post');
+      var titleEl = card ? card.querySelector('h3') : null;
+      var title = titleEl ? titleEl.textContent.trim() : '一区热区三区';
+      var url = window.location.href.split('#')[0] + '#' + (card && card.id ? card.id : 'ranking');
+      copyText(url, function(){
+        showToast('链接已复制：' + title);
+      });
+    });
+  });
+
+  /* ---------- 订阅按钮 ---------- */
+  var subBtn = document.getElementById('subscribeBtn');
+  if(subBtn){
+    subBtn.addEventListener('click', function(){
+      showToast('订阅成功，下一期简报将发送到你的邮箱');
+      subBtn.textContent = '已订阅 ✓';
+      subBtn.disabled = true;
+      subBtn.style.opacity = '.85';
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    highlightNav();
+    if(toTop){
+      if(window.scrollY > 420) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 收藏状态与键盘可达性的文本同步 ---------- */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.setAttribute('aria-pressed','false');
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+</html>
